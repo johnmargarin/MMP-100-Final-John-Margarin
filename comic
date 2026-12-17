@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fear Not</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">A digital comic</p>
+    <h1>Fear Not</h1>
+    <p class="byline">Created by John Margarin</p>
+    <p class="intro">
+      This comic project was created using photographs I took of my girlfriend wearing her Halloween costume. I edited and arranged the images in Photoshop to create a short horror story. The visual style and atmosphere were inspired by The Mandela Catalogue, a horror series known for its unsettling imagery and disturbing atmosphere. I wanted to use that inspiration to create something of my own while experimenting with storytelling through digital images.
+    </p>
+  </header>
+
+  <main>
+    <section class="comic" aria-label="Comic panels">
+      <figure class="panel">
+        <img src="images/panel-1.jpg" alt="Comic panel 1">
+        <figcaption>Panel 1</figcaption>
+      </figure>
+      <figure class="panel">
+        <img src="images/panel-2.jpg" alt="Comic panel 2">
+        <figcaption>Panel 2</figcaption>
+      </figure>
+      <figure class="panel">
+        <img src="images/panel-3.jpg" alt="Comic panel 3">
+        <figcaption>Panel 3</figcaption>
+      </figure>
+      <figure class="panel">
+        <img src="images/panel-4.jpg" alt="Comic panel 4">
+        <figcaption>Panel 4</figcaption>
+      </figure>
+      <figure class="panel">
+        <img src="images/panel-5.jpg" alt="Comic panel 5">
+        <figcaption>Panel 5</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Credits</h2>
+    <p>
+      All photographs were taken by me, featuring my girlfriend in her Halloween costume.
+    </p>
+    <p class="copyright">© 2026 John Margarin · MMP 100</p>
+  </footer>
+</body>
+</html>
